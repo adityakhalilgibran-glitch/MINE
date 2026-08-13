@@ -1,0 +1,2601 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Hani Hartini 💙</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   DASAR
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: #03070b;
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+/* BACKGROUND */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(105,210,255,.12),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(60,160,255,.10),
+            transparent 30%
+        );
+
+    pointer-events: none;
+
+    z-index: -2;
+}
+
+
+/* =====================================================
+   PARTICLES
+===================================================== */
+
+#particles {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.particle {
+
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    background: #8ee7ff;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 12px #70dcff;
+
+    animation: float linear infinite;
+
+    opacity: .7;
+}
+
+@keyframes float {
+
+    from {
+
+        transform:
+            translateY(110vh);
+
+        opacity: 0;
+    }
+
+    20% {
+        opacity: .8;
+    }
+
+    80% {
+        opacity: .8;
+    }
+
+    to {
+
+        transform:
+            translateY(-10vh);
+
+        opacity: 0;
+    }
+}
+
+
+/* =====================================================
+   OPENING
+===================================================== */
+
+#opening {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle,
+            #071722,
+            #020508 65%
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    z-index: 999;
+
+    transition: 1.2s ease;
+}
+
+.opening-content {
+
+    padding: 30px;
+}
+
+.small-text {
+
+    color: #8ee7ff;
+
+    letter-spacing: 5px;
+
+    font-size: 11px;
+
+    margin-bottom: 20px;
+}
+
+.opening-content h1 {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size:
+        clamp(55px, 15vw, 130px);
+
+    letter-spacing: 8px;
+
+    color: white;
+
+    text-shadow:
+
+        0 0 10px
+        rgba(130,220,255,.6),
+
+        0 0 40px
+        rgba(70,180,255,.3);
+}
+
+.opening-content p {
+
+    color: #9daab2;
+
+    margin: 20px 0 35px;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+.open-btn {
+
+    border:
+        1px solid #79dcff;
+
+    color: #9be8ff;
+
+    background:
+        rgba(70,180,255,.05);
+
+    padding:
+        14px 35px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    transition: .4s;
+
+    font-family: inherit;
+}
+
+.open-btn:hover {
+
+    background: #79dcff;
+
+    color: #020508;
+
+    box-shadow:
+        0 0 30px
+        rgba(100,220,255,.5);
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.hero-content {
+
+    max-width: 900px;
+}
+
+.label {
+
+    color: #81ddff;
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+
+    text-transform: uppercase;
+}
+
+.hero h2 {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size:
+        clamp(65px, 14vw, 145px);
+
+    line-height: .9;
+
+    margin: 25px 0;
+
+    font-weight: 500;
+
+    background:
+
+        linear-gradient(
+            120deg,
+            white,
+            #83e3ff,
+            white
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.hero .subtitle {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #aebbc2;
+
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   SECTION
+===================================================== */
+
+section {
+
+    padding:
+        100px 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.section-title {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 55px;
+
+    text-align: center;
+
+    font-weight: 500;
+
+    margin-bottom: 50px;
+}
+
+.section-title span {
+
+    color: #83e3ff;
+}
+
+
+/* =====================================================
+   SURAT
+===================================================== */
+
+.letter {
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.04),
+            rgba(90,200,255,.025)
+        );
+
+    border:
+        1px solid
+        rgba(130,220,255,.15);
+
+    border-radius: 25px;
+
+    padding: 45px;
+
+    line-height: 2;
+
+    color: #d4dce0;
+
+    box-shadow:
+        0 0 50px
+        rgba(40,160,255,.05);
+}
+
+.letter .dear {
+
+    color: #8ee7ff;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+.letter p {
+
+    margin-bottom: 18px;
+}
+
+.signature {
+
+    margin-top: 35px;
+
+    text-align: right;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 30px;
+
+    color: #8ee7ff;
+}
+
+
+/* =====================================================
+   KARTU CERITA
+===================================================== */
+
+.story-card {
+
+    position: relative;
+
+    padding: 55px;
+
+    border-radius: 30px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.045),
+            rgba(80,190,255,.025)
+        );
+
+    border:
+        1px solid
+        rgba(130,220,255,.15);
+
+    box-shadow:
+        0 0 60px
+        rgba(40,180,255,.04);
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+}
+
+.story-number {
+
+    color: #6fdcff;
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+}
+
+.story-card h2 {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 55px;
+
+    font-weight: 500;
+
+    margin-bottom: 35px;
+}
+
+.story-card h2 span {
+
+    color: #82e2ff;
+}
+
+.story-card p {
+
+    color: #b9c5ca;
+
+    line-height: 2;
+
+    margin-bottom: 22px;
+
+    font-size: 15px;
+}
+
+.story-card .highlight {
+
+    color: #dff8ff;
+
+    border-left:
+        2px solid #78dcff;
+
+    padding-left: 20px;
+
+    margin-top: 30px;
+}
+
+
+/* =====================================================
+   JUDUL SLIDER
+===================================================== */
+
+.slider-intro {
+
+    text-align: center;
+
+    max-width: 650px;
+
+    margin:
+        -25px auto 40px;
+
+    color: #8e9da5;
+
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   SLIDER FOTO TERPISAH
+===================================================== */
+
+.photo-slider {
+
+    width: 100%;
+
+    max-width: 750px;
+
+    height: 650px;
+
+    margin: auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    background: #020608;
+
+    border:
+        1px solid
+        rgba(130,220,255,.2);
+
+    box-shadow:
+        0 0 80px
+        rgba(50,190,255,.08);
+}
+
+.photo-slide {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: none;
+
+    animation:
+        photoFade .7s ease;
+}
+
+.photo-slide.active {
+
+    display: block;
+}
+
+.photo-slide img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.photo-slide::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 60%,
+            rgba(0,0,0,.8)
+        );
+}
+
+.photo-number {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 25px;
+
+    bottom: 25px;
+
+    color: #9be8ff;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+}
+
+@keyframes photoFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(1.04);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+    }
+}
+
+
+/* =====================================================
+   SLIDER KATA-KATA TERPISAH
+===================================================== */
+
+.words-slider {
+
+    max-width: 800px;
+
+    min-height: 520px;
+
+    margin: auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.045),
+            rgba(70,180,255,.025)
+        );
+
+    border:
+        1px solid
+        rgba(130,220,255,.18);
+
+    box-shadow:
+        0 0 70px
+        rgba(40,180,255,.05);
+}
+
+.word-slide {
+
+    display: none;
+
+    min-height: 520px;
+
+    padding:
+        70px 90px;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    animation:
+        wordFade .7s ease;
+}
+
+.word-slide.active {
+
+    display: flex;
+}
+
+.word-content {
+
+    max-width: 650px;
+}
+
+.word-number {
+
+    color: #80e2ff;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+}
+
+.word-content h3 {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 55px;
+
+    font-weight: 500;
+
+    margin-bottom: 30px;
+
+    color: white;
+}
+
+.word-content h3 span {
+
+    color: #83e3ff;
+}
+
+.word-content p {
+
+    color: #b9c5ca;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+.word-highlight {
+
+    color: #8ee7ff !important;
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 27px !important;
+
+    margin-top: 25px;
+}
+
+@keyframes wordFade {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =====================================================
+   TOMBOL SLIDER
+===================================================== */
+
+.slider-prev,
+.slider-next {
+
+    position: absolute;
+
+    z-index: 10;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(130,220,255,.5);
+
+    background:
+        rgba(0,0,0,.5);
+
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.slider-prev {
+
+    left: 18px;
+}
+
+.slider-next {
+
+    right: 18px;
+}
+
+.slider-prev:hover,
+.slider-next:hover {
+
+    background: #80e2ff;
+
+    color: #001018;
+
+    box-shadow:
+        0 0 30px
+        rgba(100,220,255,.6);
+}
+
+
+/* =====================================================
+   DOTS
+===================================================== */
+
+.slider-dots {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    display: flex;
+
+    gap: 7px;
+
+    z-index: 20;
+}
+
+.slider-dot {
+
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,.35);
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.slider-dot.active {
+
+    width: 25px;
+
+    border-radius: 10px;
+
+    background: #80e2ff;
+
+    box-shadow:
+        0 0 12px #80e2ff;
+}
+
+
+/* =====================================================
+   HADIAH
+===================================================== */
+
+.surprise {
+
+    text-align: center;
+}
+
+.gift {
+
+    width: 120px;
+
+    height: 100px;
+
+    margin:
+        0 auto 30px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    animation:
+        giftFloat 2s
+        infinite
+        ease-in-out;
+}
+
+@keyframes giftFloat {
+
+    0%,100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-12px);
+    }
+}
+
+.gift-box {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 120px;
+
+    height: 80px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #72ddff,
+            #277ea0
+        );
+
+    border-radius: 5px;
+}
+
+.gift-lid {
+
+    position: absolute;
+
+    top: 10px;
+
+    width: 130px;
+
+    left: -5px;
+
+    height: 25px;
+
+    background: #8ce5ff;
+
+    border-radius: 5px;
+}
+
+.ribbon-v {
+
+    position: absolute;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    height: 80px;
+
+    width: 15px;
+
+    background: #dff9ff;
+
+    bottom: 0;
+}
+
+.surprise-text {
+
+    display: none;
+
+    animation:
+        appear 1s ease;
+}
+
+.surprise-text.show {
+
+    display: block;
+}
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+.surprise-text h3 {
+
+    font-family:
+        'Cormorant Garamond',
+        serif;
+
+    font-size: 45px;
+
+    color: #8ee7ff;
+
+    margin-bottom: 20px;
+}
+
+.surprise-text p {
+
+    color: #c8d2d7;
+
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+.music-btn {
+
+    position: fixed;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid #70dcff;
+
+    background:
+        rgba(3,7,11,.85);
+
+    color: #80e2ff;
+
+    cursor: pointer;
+
+    z-index: 100;
+
+    display: none;
+
+    font-size: 20px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    text-align: center;
+
+    padding:
+        80px 20px;
+
+    color: #64747d;
+
+    font-size: 12px;
+}
+
+footer span {
+
+    color: #81ddff;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:700px) {
+
+    section {
+
+        padding:
+            75px 18px;
+    }
+
+    .section-title {
+
+        font-size: 45px;
+    }
+
+    .letter {
+
+        padding: 25px;
+    }
+
+    .story-card {
+
+        padding:
+            30px 24px;
+    }
+
+    .story-card h2 {
+
+        font-size: 43px;
+    }
+
+    .story-card p {
+
+        font-size: 14px;
+    }
+
+    .photo-slider {
+
+        height: 600px;
+
+        border-radius: 22px;
+    }
+
+    .words-slider {
+
+        min-height: 570px;
+
+        border-radius: 22px;
+    }
+
+    .word-slide {
+
+        min-height: 570px;
+
+        padding:
+            60px 45px;
+    }
+
+    .word-content h3 {
+
+        font-size: 42px;
+    }
+
+    .word-content p {
+
+        font-size: 13px;
+
+        line-height: 1.9;
+    }
+
+    .word-highlight {
+
+        font-size: 24px !important;
+    }
+
+    .slider-prev,
+    .slider-next {
+
+        width: 40px;
+
+        height: 40px;
+
+        font-size: 25px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     PARTICLES
+===================================================== -->
+
+<div id="particles"></div>
+
+
+<!-- =====================================================
+     OPENING
+===================================================== -->
+
+<div id="opening">
+
+    <div class="opening-content">
+
+        <div class="small-text">
+
+            A LITTLE SURPRISE FOR
+
+        </div>
+
+
+        <h1>
+
+            HANI
+
+        </h1>
+
+
+        <p>
+
+            Ada sesuatu yang ingin aku sampaikan
+            <br>
+
+            khusus untuk seseorang yang
+            sangat berarti dalam hidupku.
+
+        </p>
+
+
+        <button
+            class="open-btn"
+            onclick="openWebsite()">
+
+            BUKA KEJUTANNYA ✦
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MUSIK
+===================================================== -->
+
+<audio
+    id="music"
+    src="aud1.mpeg"
+    loop>
+</audio>
+
+
+<button
+    class="music-btn"
+    id="musicBtn"
+    onclick="toggleMusic()">
+
+    ♫
+
+</button>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<div class="hero">
+
+    <div class="hero-content">
+
+        <div class="label">
+
+            Happy Birthday,
+            My Future Wife
+
+        </div>
+
+
+        <h2>
+
+            HANI
+            <br>
+            HARTINI
+
+        </h2>
+
+
+        <p class="subtitle">
+
+            Hari ini bukan hanya tentang
+            bertambahnya usia.
+
+            Hari ini adalah tentang merayakan
+            hadirnya seseorang yang membuat
+            hidup terasa jauh lebih indah.
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SURAT
+===================================================== -->
+
+<section>
+
+    <h2 class="section-title">
+
+        Untuk <span>Hani</span>
+
+    </h2>
+
+
+    <div class="letter">
+
+        <div class="dear">
+
+            Dear, Hani Hartini 💙
+
+        </div>
+
+
+        <p>
+
+            Selamat ulang tahun untuk perempuan
+            yang suatu hari nanti ingin aku panggil
+            sebagai istriku.
+
+        </p>
+
+
+        <p>
+
+            Aku mungkin tidak selalu pandai
+            mengungkapkan apa yang ada di dalam hati.
+
+            Tapi hari ini aku ingin kamu tahu,
+            bahwa kehadiranmu adalah salah satu
+            hal terbaik yang pernah datang dalam hidupku.
+
+        </p>
+
+
+        <p>
+
+            Di antara begitu banyak orang yang
+            bisa hadir dalam hidup seseorang,
+            aku bersyukur karena aku dipertemukan
+            denganmu.
+
+        </p>
+
+
+        <p>
+
+            Semoga di usia barumu ini,
+            kamu selalu dikelilingi oleh hal-hal baik.
+
+            Semoga langkahmu dimudahkan,
+            impianmu satu per satu menjadi nyata,
+            dan senyummu selalu punya alasan
+            untuk tetap ada.
+
+        </p>
+
+
+        <p>
+
+            Dan kalau suatu hari nanti kita benar-benar
+            sampai pada hari yang kita impikan,
+
+            aku ingin melihat kembali website kecil ini
+            sambil tersenyum dan berkata:
+
+            <i>
+                "Ternyata dari dulu aku memang
+                sudah memilih kamu."
+            </i>
+
+        </p>
+
+
+        <div class="signature">
+
+            Dengan seluruh rasa sayang,
+            <br>
+
+            calon suamimu 💙
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+      
+
+
+<!-- =====================================================
+     SLIDER KATA-KATA
+===================================================== -->
+
+<section>
+
+    <h2 class="section-title">
+
+        A Few <span>Words</span>
+
+    </h2>
+
+
+    <p class="slider-intro">
+
+        Geser satu per satu.
+
+        Karena ada beberapa hal yang
+        ingin aku sampaikan kepadamu. 💙
+
+    </p>
+
+
+    <div class="words-slider">
+
+
+        <!-- KATA 1 -->
+
+        <div class="word-slide active">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    01 / 06
+
+                </div>
+
+                <h3>
+
+                    Tentang <span>Kamu</span>
+
+                </h3>
+
+                <p>
+
+                    Hani, kamu adalah seseorang yang
+                    perlahan-lahan menjadi rumah bagi hatiku.
+
+                    Dari sekian banyak orang yang hadir
+                    dalam hidupku,
+
+                    entah bagaimana kamu menjadi seseorang
+                    yang paling ingin aku pertahankan.
+
+                </p>
+
+                <p>
+
+                    Aku bersyukur bisa mengenalmu,
+                    menyayangimu,
+                    dan memiliki kesempatan untuk
+                    berjalan bersamamu.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KATA 2 -->
+
+        <div class="word-slide">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    02 / 06
+
+                </div>
+
+                <h3>
+
+                    Alasan Aku
+                    <span>Memilihmu</span>
+
+                </h3>
+
+                <p>
+
+                    Aku memilihmu bukan karena
+                    kamu sempurna.
+
+                    Aku memilihmu karena bersamamu
+                    aku merasa bisa menjadi diriku sendiri.
+
+                </p>
+
+                <p>
+
+                    Ketika membayangkan masa depan,
+                    aku selalu ingin melihatmu
+                    berada di dalamnya.
+
+                </p>
+
+                <p class="word-highlight">
+
+                    Aku memilihmu,
+                    dan aku ingin terus memilihmu.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KATA 3 -->
+
+        <div class="word-slide">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    03 / 06
+
+                </div>
+
+                <h3>
+
+                    Doaku
+                    <span>Untukmu</span>
+
+                </h3>
+
+                <p>
+
+                    Semoga di usia barumu ini,
+                    kamu selalu diberikan kesehatan,
+                    kebahagiaan,
+                    ketenangan,
+                    dan kekuatan.
+
+                </p>
+
+                <p>
+
+                    Semoga setiap impian yang kamu
+                    perjuangkan perlahan menjadi nyata.
+
+                </p>
+
+                <p class="word-highlight">
+
+                    Semoga senyummu selalu punya
+                    alasan untuk tetap ada.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KATA 4 -->
+
+        <div class="word-slide">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    04 / 06
+
+                </div>
+
+                <h3>
+
+                    Masa Depan
+                    <span>Kita</span>
+
+                </h3>
+
+                <p>
+
+                    Aku tidak tahu persis seperti apa
+                    masa depan kita nanti.
+
+                </p>
+
+                <p>
+
+                    Tapi aku tahu satu hal:
+
+                    aku ingin memperjuangkan
+                    masa depan itu bersamamu.
+
+                </p>
+
+                <p>
+
+                    Aku ingin punya rumah bersamamu,
+                    tertawa bersamamu,
+                    menghadapi masalah bersamamu,
+                    dan pulang kepadamu.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KATA 5 -->
+
+        <div class="word-slide">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    05 / 06
+
+                </div>
+
+                <h3>
+
+                    Perjalanan
+                    <span>Kita</span>
+
+                </h3>
+
+                <p>
+
+                    Mungkin perjalanan kita
+                    belum sempurna.
+
+                </p>
+
+                <p>
+
+                    Masih banyak cerita yang belum
+                    kita tulis,
+
+                    masih banyak tempat yang belum
+                    kita datangi,
+
+                    dan masih banyak kenangan
+                    yang belum kita buat.
+
+                </p>
+
+                <p class="word-highlight">
+
+                    Tapi aku ingin semua cerita
+                    berikutnya tetap bersamamu.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- KATA 6 -->
+
+        <div class="word-slide">
+
+            <div class="word-content">
+
+                <div class="word-number">
+
+                    06 / 06
+
+                </div>
+
+                <h3>
+
+                    Untuk
+                    <span>Selamanya</span>
+
+                </h3>
+
+                <p>
+
+                    Kalau nanti waktu berjalan begitu cepat,
+                    usia kita bertambah,
+                    dan kehidupan berubah,
+
+                    aku berharap satu hal tetap sama.
+
+                </p>
+
+                <p>
+
+                    Kita masih saling menggenggam tangan.
+
+                    Kita masih saling memilih.
+
+                    Kita masih saling menyayangi.
+
+                </p>
+
+                <p class="word-highlight">
+
+                    Karena dari sekian banyak pilihan
+                    dalam hidupku,
+
+                    aku ingin tetap memilih kamu. 💙
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="slider-prev"
+            onclick="changeWord(-1)">
+
+            ‹
+
+        </button>
+
+
+        <button
+            class="slider-next"
+            onclick="changeWord(1)">
+
+            ›
+
+        </button>
+
+
+        <div class="slider-dots">
+
+            <span
+                class="slider-dot word-dot active"
+                onclick="showWord(0)">
+            </span>
+
+            <span
+                class="slider-dot word-dot"
+                onclick="showWord(1)">
+            </span>
+
+            <span
+                class="slider-dot word-dot"
+                onclick="showWord(2)">
+            </span>
+
+            <span
+                class="slider-dot word-dot"
+                onclick="showWord(3)">
+            </span>
+
+            <span
+                class="slider-dot word-dot"
+                onclick="showWord(4)">
+            </span>
+
+            <span
+                class="slider-dot word-dot"
+                onclick="showWord(5)">
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SLIDER FOTO
+===================================================== -->
+
+<section>
+
+    <h2 class="section-title">
+
+        Our <span>Memories</span>
+
+    </h2>
+
+
+    <p class="slider-intro">
+
+        Bukan Hanya Sebuah
+        Gambar Tapi Setiap
+        Kenangan yang akan
+        terus kita simpan. 💙
+
+    </p>
+
+
+    <div class="photo-slider">
+
+
+        <!-- FOTO 1 -->
+
+        <div class="photo-slide active">
+
+            <img
+                src= "jpg6.jpeg"
+                alt="Foto Hani 1">
+
+            <div class="photo-number">
+
+                01 / 06
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO 2 -->
+
+        <div class="photo-slide">
+
+            <img
+                src= "a1.jpeg"
+                alt="Foto Hani 2">
+
+            <div class="photo-number">
+
+                02 / 06
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO 3 -->
+
+        <div class="photo-slide">
+
+            <img
+                src="a3.jpeg"
+                alt="Foto Hani 3">
+
+            <div class="photo-number">
+
+                03 / 06
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO 4 -->
+
+        <div class="photo-slide">
+
+            <img
+                src="a4.jpeg"
+                alt="Foto Hani 4">
+
+            <div class="photo-number">
+
+                04 / 06
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO 5 -->
+
+        <div class="photo-slide">
+
+            <img
+                src="jpg4.jpeg"
+                alt="Foto Hani 5">
+
+            <div class="photo-number">
+
+                05 / 06
+
+            </div>
+
+        </div>
+
+
+        <!-- FOTO 6 -->
+
+        <div class="photo-slide">
+
+            <img
+                src="foto1.jpeg"
+                alt="Foto Hani 6">
+
+            <div class="photo-number">
+
+                06 / 06
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="slider-prev"
+            onclick="changePhoto(-1)">
+
+            ‹
+
+        </button>
+
+
+        <button
+            class="slider-next"
+            onclick="changePhoto(1)">
+
+            ›
+
+        </button>
+
+
+        <div class="slider-dots">
+
+            <span
+                class="slider-dot photo-dot active"
+                onclick="showPhoto(0)">
+            </span>
+
+            <span
+                class="slider-dot photo-dot"
+                onclick="showPhoto(1)">
+            </span>
+
+            <span
+                class="slider-dot photo-dot"
+                onclick="showPhoto(2)">
+            </span>
+
+            <span
+                class="slider-dot photo-dot"
+                onclick="showPhoto(3)">
+            </span>
+
+            <span
+                class="slider-dot photo-dot"
+                onclick="showPhoto(4)">
+            </span>
+
+            <span
+                class="slider-dot photo-dot"
+                onclick="showPhoto(5)">
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     HADIAH
+===================================================== -->
+
+<section class="surprise">
+
+    <h2 class="section-title">
+
+        One More
+        <span>Thing</span>
+
+    </h2>
+
+
+    <div
+        class="gift"
+        onclick="openGift()">
+
+        <div class="gift-lid"></div>
+
+        <div class="gift-box"></div>
+
+        <div class="ribbon-v"></div>
+
+    </div>
+
+
+    <p style="color:#71838c;">
+
+        Klik hadiahnya 💙
+
+    </p>
+
+
+    <div
+        class="surprise-text"
+        id="surpriseText">
+
+        <h3>
+
+            I Choose You.
+
+        </h3>
+
+
+        <p>
+
+            Dari sekian banyak manusia di dunia ini,
+
+            entah bagaimana semesta mempertemukan
+            aku denganmu.
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Dan kalau aku diberi kesempatan
+            untuk memilih lagi,
+
+            aku tetap akan memilih kamu.
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Selamat ulang tahun,
+            Hani Hartini.
+
+            <br><br>
+
+            Semoga tahun-tahun berikutnya
+            kita rayakan bersama. 💙
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    Made with
+    <span>♥</span>
+    for Hani Hartini
+
+    <br><br>
+
+    <span>
+        Happy Birthday,
+        My Future Wife.
+    </span>
+
+</footer>
+
+
+<script>
+
+/* =====================================================
+   PARTICLES
+===================================================== */
+
+const particleContainer =
+    document.getElementById("particles");
+
+for(let i = 0; i < 70; i++) {
+
+    const particle =
+        document.createElement("div");
+
+    particle.className =
+        "particle";
+
+    particle.style.left =
+        Math.random() * 100 + "%";
+
+    particle.style.animationDuration =
+        (5 + Math.random() * 10) + "s";
+
+    particle.style.animationDelay =
+        Math.random() * 8 + "s";
+
+    particleContainer.appendChild(
+        particle
+    );
+}
+
+
+/* =====================================================
+   OPEN WEBSITE
+===================================================== */
+
+function openWebsite() {
+
+    const opening =
+        document.getElementById("opening");
+
+    opening.style.opacity = "0";
+
+    setTimeout(() => {
+
+        opening.style.display =
+            "none";
+
+        document.getElementById(
+            "musicBtn"
+        ).style.display = "block";
+
+        const music =
+            document.getElementById("music");
+
+        music.play()
+        .catch(() => {});
+
+    }, 1200);
+}
+
+
+/* =====================================================
+   SLIDER FOTO
+===================================================== */
+
+let currentPhoto = 0;
+
+const photoSlides =
+    document.querySelectorAll(
+        ".photo-slide"
+    );
+
+const photoDots =
+    document.querySelectorAll(
+        ".photo-dot"
+    );
+
+
+function showPhoto(index) {
+
+    if(index >= photoSlides.length) {
+
+        currentPhoto = 0;
+
+    }
+
+    else if(index < 0) {
+
+        currentPhoto =
+            photoSlides.length - 1;
+
+    }
+
+    else {
+
+        currentPhoto = index;
+
+    }
+
+
+    photoSlides.forEach(
+        slide => {
+
+            slide.classList.remove(
+                "active"
+            );
+
+        }
+    );
+
+
+    photoDots.forEach(
+        dot => {
+
+            dot.classList.remove(
+                "active"
+            );
+
+        }
+    );
+
+
+    photoSlides[currentPhoto]
+        .classList.add("active");
+
+
+    photoDots[currentPhoto]
+        .classList.add("active");
+}
+
+
+function changePhoto(direction) {
+
+    showPhoto(
+        currentPhoto + direction
+    );
+
+}
+
+
+/* FOTO AUTO SLIDE */
+
+setInterval(() => {
+
+    changePhoto(1);
+
+}, 6000);
+
+
+/* =====================================================
+   SWIPE FOTO
+===================================================== */
+
+let photoStartX = 0;
+
+let photoEndX = 0;
+
+const photoSlider =
+    document.querySelector(
+        ".photo-slider"
+    );
+
+
+photoSlider.addEventListener(
+    "touchstart",
+    function(e) {
+
+        photoStartX =
+            e.changedTouches[0]
+            .screenX;
+
+    }
+);
+
+
+photoSlider.addEventListener(
+    "touchend",
+    function(e) {
+
+        photoEndX =
+            e.changedTouches[0]
+            .screenX;
+
+        const difference =
+            photoStartX -
+            photoEndX;
+
+        if(Math.abs(difference) < 50)
+            return;
+
+        if(difference > 0)
+            changePhoto(1);
+        else
+            changePhoto(-1);
+
+    }
+);
+
+
+/* =====================================================
+   SLIDER KATA-KATA
+===================================================== */
+
+let currentWord = 0;
+
+const wordSlides =
+    document.querySelectorAll(
+        ".word-slide"
+    );
+
+const wordDots =
+    document.querySelectorAll(
+        ".word-dot"
+    );
+
+
+function showWord(index) {
+
+    if(index >= wordSlides.length) {
+
+        currentWord = 0;
+
+    }
+
+    else if(index < 0) {
+
+        currentWord =
+            wordSlides.length - 1;
+
+    }
+
+    else {
+
+        currentWord = index;
+
+    }
+
+
+    wordSlides.forEach(
+        slide => {
+
+            slide.classList.remove(
+                "active"
+            );
+
+        }
+    );
+
+
+    wordDots.forEach(
+        dot => {
+
+            dot.classList.remove(
+                "active"
+            );
+
+        }
+    );
+
+
+    wordSlides[currentWord]
+        .classList.add("active");
+
+
+    wordDots[currentWord]
+        .classList.add("active");
+}
+
+
+function changeWord(direction) {
+
+    showWord(
+        currentWord + direction
+    );
+
+}
+
+
+/* KATA AUTO SLIDE */
+
+setInterval(() => {
+
+    changeWord(1);
+
+}, 8000);
+
+
+/* =====================================================
+   SWIPE KATA-KATA
+===================================================== */
+
+let wordStartX = 0;
+
+let wordEndX = 0;
+
+const wordsSlider =
+    document.querySelector(
+        ".words-slider"
+    );
+
+
+wordsSlider.addEventListener(
+    "touchstart",
+    function(e) {
+
+        wordStartX =
+            e.changedTouches[0]
+            .screenX;
+
+    }
+);
+
+
+wordsSlider.addEventListener(
+    "touchend",
+    function(e) {
+
+        wordEndX =
+            e.changedTouches[0]
+            .screenX;
+
+        const difference =
+            wordStartX -
+            wordEndX;
+
+        if(Math.abs(difference) < 50)
+            return;
+
+        if(difference > 0)
+            changeWord(1);
+        else
+            changeWord(-1);
+
+    }
+);
+
+
+/* =====================================================
+   HADIAH
+===================================================== */
+
+function openGift() {
+
+    const surprise =
+        document.getElementById(
+            "surpriseText"
+        );
+
+    surprise.classList.toggle(
+        "show"
+    );
+
+    if(
+        surprise.classList.contains(
+            "show"
+        )
+    ) {
+
+        createConfetti();
+
+    }
+}
+
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+function toggleMusic() {
+
+    const music =
+        document.getElementById(
+            "music"
+        );
+
+    if(music.paused) {
+
+        music.play();
+
+    }
+
+    else {
+
+        music.pause();
+
+    }
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+function createConfetti() {
+
+    const colors = [
+        "#83e3ff",
+        "#ffffff",
+        "#45b9e8",
+        "#9eeaff"
+    ];
+
+
+    for(let i = 0; i < 80; i++) {
+
+        const confetti =
+            document.createElement(
+                "div"
+            );
+
+        confetti.style.position =
+            "fixed";
+
+        confetti.style.width =
+            "7px";
+
+        confetti.style.height =
+            "7px";
+
+        confetti.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+        confetti.style.left =
+            "50%";
+
+        confetti.style.top =
+            "50%";
+
+        confetti.style.zIndex =
+            "999";
+
+        document.body.appendChild(
+            confetti
+        );
+
+
+        const angle =
+            Math.random() *
+            Math.PI * 2;
+
+        const distance =
+            200 +
+            Math.random() * 500;
+
+        const x =
+            Math.cos(angle) *
+            distance;
+
+        const y =
+            Math.sin(angle) *
+            distance;
+
+
+        confetti.animate(
+
+            [
+
+                {
+
+                    transform:
+                        "translate(-50%, -50%) rotate(0deg)",
+
+                    opacity: 1
+
+                },
+
+                {
+
+                    transform:
+                        `translate(${x}px, ${y}px) rotate(720deg)`,
+
+                    opacity: 0
+
+                }
+
+            ],
+
+            {
+
+                duration:
+                    1200 +
+                    Math.random() * 800,
+
+                easing:
+                    "cubic-bezier(.1,.8,.3,1)"
+
+            }
+
+        );
+
+
+        setTimeout(() => {
+
+            confetti.remove();
+
+        }, 2200);
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
